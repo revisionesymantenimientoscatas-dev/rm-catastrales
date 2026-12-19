@@ -620,3 +620,100 @@ h2{text-wrap:balance}
   font-weight: 400;
   opacity: 0.78;
 }
+
+/* V4: exclusivamente callejeros municipales */
+#callejero .hero-image{background-image:linear-gradient(90deg,rgba(16,28,49,.96),rgba(16,28,49,.72) 40%,rgba(16,28,49,.12) 100%),url('assets/A7_original.jpg');background-position:center 55%;background-size:cover}
+[data-page="callejero"] .v4-intro{align-items:center;gap:32px}
+[data-page="callejero"] .v4-photo{width:100%;margin:0}
+[data-page="callejero"] .v4-photo img{width:100%;height:auto;max-height:480px;object-fit:contain;display:block}
+
+/* V11: exclusivamente los seis servicios de callejero */
+#servicio-callejero .callejero-horizontal{display:flex;flex-direction:column;gap:0;}
+#servicio-callejero .callejero-fila{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);}
+#servicio-callejero .callejero-miniatura{width:180px;height:135px;border-radius:12px;overflow:hidden;background:#eaf0f5;}
+#servicio-callejero .callejero-miniatura img{width:100%;height:100%;object-fit:cover;display:block;}
+#servicio-callejero .callejero-fila:nth-child(2) img,#servicio-callejero .callejero-fila:nth-child(4) img,#servicio-callejero .callejero-fila:nth-child(5) img{object-fit:contain;}
+#servicio-callejero .callejero-miniatura div{height:100%;display:grid;place-items:center;text-align:center;padding:10px;font-size:.8rem;color:#687483;}
+#servicio-callejero .callejero-texto h3{margin:5px 0 7px;font-size:1.15rem;}
+#servicio-callejero .callejero-texto p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.65;}
+@media(max-width:600px){#servicio-callejero .callejero-fila{grid-template-columns:100px minmax(0,1fr);gap:14px;align-items:start;}#servicio-callejero .callejero-miniatura{width:100px;height:100px;}}
+
+/* V12: presentación de planos exclusivamente en Callejeros Municipales */
+#comparativa-numeracion .v12-intro{align-items:start;gap:40px}
+#comparativa-numeracion .v12-planos{margin-top:0;min-width:0}
+#comparativa-numeracion .callejero-comparison-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:16px}
+#comparativa-numeracion .gallery-item{width:100%;height:auto;min-width:0}
+#comparativa-numeracion .gallery-item img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;flex:none}
+#comparativa-numeracion .gallery-item span{padding:10px 14px;color:var(--ink)}
+
+/* V14: mismo formato horizontal para la selección adicional */
+/* V11: exclusivamente los seis servicios de callejero */
+#seleccion-callejero .callejero-horizontal{display:flex;flex-direction:column;gap:0;}
+#seleccion-callejero .callejero-fila{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);}
+#seleccion-callejero .callejero-miniatura{width:180px;height:135px;border-radius:12px;overflow:hidden;background:#eaf0f5;}
+#seleccion-callejero .callejero-miniatura img{width:100%;height:100%;object-fit:cover;display:block;}
+#seleccion-callejero .callejero-miniatura div{height:100%;display:grid;place-items:center;text-align:center;padding:10px;font-size:.8rem;color:#687483;}
+#seleccion-callejero .callejero-texto h3{margin:5px 0 7px;font-size:1.15rem;}
+#seleccion-callejero .callejero-texto p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.65;}
+@media(max-width:600px){#seleccion-callejero .callejero-fila{grid-template-columns:100px minmax(0,1fr);gap:14px;align-items:start;}#seleccion-callejero .callejero-miniatura{width:100px;height:100px;}}
+
+
+#seleccion-callejero .callejero-texto a{display:none;}
+
+/* V16 */
+.callejero-process .v16-resultados{margin-top:20px}.callejero-process .v16-resultados .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.callejero-process .v16-resultados .gallery-item{min-width:0;width:100%}.callejero-process .v16-resultados img{width:100%;height:auto;object-fit:contain;cursor:zoom-in}@media(max-width:600px){.callejero-process .v16-resultados .gallery{grid-template-columns:1fr}}
+
+/* V17: ajustes exclusivos de Callejeros Municipales */
+section.section[data-page="callejero"]{padding-top:48px;padding-bottom:48px}
+.callejero-process .v16-resultados{grid-column:1/-1;width:100%;margin-top:0}
+.callejero-process .v16-resultados .gallery{gap:20px;margin-top:0}
+.callejero-process .v16-resultados .gallery-item img{aspect-ratio:auto;flex:none;display:block;width:100%;height:auto;object-fit:contain}
+.callejero-process .v16-resultados .gallery-item span{text-align:center}
+@media(max-width:600px){section.section[data-page="callejero"]{padding-top:32px;padding-bottom:32px}}
+
+/* V18: resultado integrado y separador vertical */
+.callejero-process{row-gap:24px!important}.callejero-process .v16-resultados h3{margin:0 0 16px;font-size:1.35rem;color:var(--navy)}.callejero-process .v16-resultados .gallery{gap:36px;position:relative}.callejero-process .v16-resultados .gallery:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:#b08b49;transform:translateX(-50%)}@media(max-width:600px){.callejero-process .v16-resultados .gallery:before{display:none}}
+
+/* V20: imagen completa y pie inferior */
+#servicio-callejero .callejero-miniatura.v20-foto{height:auto;display:block;box-shadow:none;background:#fff;}
+#servicio-callejero .callejero-miniatura.v20-foto img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;}
+#servicio-callejero .callejero-miniatura.v20-foto span{padding:8px 6px;text-align:center;font-size:.78rem;line-height:1.3;}
+#comparativa-numeracion .gallery-item:hover img,#servicio-callejero .v20-foto:hover img{transform:none;}
+
+#comparativa-numeracion .callejero-comparison-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start} #comparativa-numeracion .callejero-comparison-gallery .gallery-item{display:flex;flex-direction:column;align-self:stretch;background:white} #comparativa-numeracion .callejero-comparison-gallery .gallery-item img{aspect-ratio:4/3;height:auto;object-fit:contain} #comparativa-numeracion .callejero-comparison-gallery .gallery-item span{text-align:center;font-size:.85rem;padding:10px 5px} @media(max-width:600px){#comparativa-numeracion .callejero-comparison-gallery{grid-template-columns:1fr}}
+
+#servicio-callejero .fase-vacia{background:#fff;border:1px dashed #c5cdd4;box-sizing:border-box;}
+
+#servicio-callejero .fase-normativa{background:#fff;} #servicio-callejero .fase-normativa img{object-fit:contain;}
+
+/* V27: resumen compacto */
+.v27-resumen .two-col{align-items:center;gap:40px}.v27-resumen{padding-block:48px}.v27-fases{list-style:none;margin:0;padding:0;display:grid;gap:7px}.v27-fases li{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:baseline;gap:9px;line-height:1.35;font-size:.95rem}.v27-fases li span{color:#315d89;font-weight:800;white-space:nowrap}.v27-fases strong{color:var(--navy)}@media(max-width:760px){.v27-resumen .two-col{gap:20px}}
+
+/* V28: equilibrio de columnas y tipografía igual a las fases ilustradas */
+.v27-resumen .two-col{align-items:stretch;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.v27-resumen .two-col>div>p:not(.eyebrow){font-size:.95rem;line-height:1.65}
+.v27-fases{display:flex;flex-direction:column;justify-content:space-between;gap:8px;margin:32px 0 16px;padding:0}
+.v27-fases li{font-size:1.15rem;line-height:1.35;grid-template-columns:30px minmax(0,1fr)}
+@media(max-width:900px){.v27-resumen .two-col{grid-template-columns:1fr;gap:20px}.v27-fases{margin:0;gap:12px}}
+
+#servicio-callejero .fase-imagen{background:#fff;} #servicio-callejero .fase-imagen img{width:100%;height:100%;object-fit:contain;}
+
+
+/* V35: redacción de Callejeros Municipales y acceso directo a la consulta. */
+main > [data-page="callejero"] p:not(.eyebrow){
+  text-align:left;
+  hyphens:none;
+  overflow-wrap:break-word;
+}
+#servicio-callejero .callejero-texto p + p{margin-top:9px;}
+#enviar-consulta{scroll-margin-top:106px;}
+@media(max-width:720px){
+  #enviar-consulta{scroll-margin-top:90px;}
+}
+@media(max-width:480px){
+  #servicio-callejero .callejero-fila{
+    grid-template-columns:minmax(0,1fr);
+    gap:14px;
+  }
+  #servicio-callejero .callejero-miniatura{width:180px;height:135px;}
+}

@@ -96,7 +96,11 @@ function showView(){
    * desplazarse al ancla antes de que la sección vuelva a estar visible.
    */
   requestAnimationFrame(() => {
-    window.scrollTo({top: 0, left: 0, behavior: 'auto'});
+    if (['#comparativa-numeracion', '#resultado-proceso', '#enviar-consulta'].includes(window.location.hash)) {
+      document.getElementById(window.location.hash.slice(1))?.scrollIntoView({block:'start'});
+    } else {
+      window.scrollTo({top: 0, left: 0, behavior: 'auto'});
+    }
     updateProgress();
   });
 }
